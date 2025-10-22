@@ -1,0 +1,8 @@
+# Componentes y algoritmos seleccionados
+Para la simulación del núcleo de sistema operativo, se han definido los componentes clave que permitirán representar de forma simplificada las funciones esenciales de un sistema real. En la planificación de procesos se utilizará el algoritmo Round Robin, ideal para simular multitarea de manera equitativa y sencilla. La gestión de memoria se implementará con el método First Fit, que asigna el primer bloque libre disponible, siendo rápido y fácil de programar. Para la sincronización entre procesos se emplearán semáforos binarios, que ayudan a evitar condiciones de carrera en el acceso a recursos compartidos. La comunicación entre procesos se simulará mediante colas de mensajes FIFO, que permiten un intercambio ordenado de información. Finalmente, las operaciones de entrada y salida se realizarán a través de la consola, lo que facilita la interacción directa con el sistema mediante una interfaz de línea de comandos.
+
+
+***
+
+# Stack principal seleccionado
+El proyecto se desarrollará en C++, por ser un lenguaje cercano al hardware, ampliamente utilizado en sistemas operativos reales y con soporte para estructuras de bajo nivel, concurrencia y programación orientada a objetos. Esto permite modelar los distintos módulos del sistema de forma clara y eficiente. La interfaz elegida será una CLI (Command Line Interface), que permite al usuario interactuar con el sistema mediante comandos simples como crear procesos, ejecutar el planificador, visualizar la memoria o enviar mensajes entre procesos. Esta elección garantiza una simulación ligera, portable y fiel al entorno de administración de sistemas operativos reales.
