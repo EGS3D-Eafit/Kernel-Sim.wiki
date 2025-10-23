@@ -12,7 +12,7 @@
 
 ### **Integrantes**
 - Athina Cappelletti  
--
+- David Alejandro Ballesteros Jaimes
 -
 
 ---
