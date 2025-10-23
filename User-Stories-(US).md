@@ -1,6 +1,3 @@
-# **Entrega Parcial 1**
-### US(User Stories):
-
 #### 1 Como usuario quiero que el sistema tenga administración de paginación para los procesos:
 
 Criterios de aceptación:
