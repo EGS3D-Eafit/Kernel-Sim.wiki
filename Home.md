@@ -25,6 +25,6 @@
 
 ## Paginas:
 ### [Sobre el proyecto](https://github.com/EGS3D-Eafit/Kernel-Sim/wiki/Sobre-el-proyecto)
-### [User Stories (US)](https://github.com/EGS3D-Eafit/Kernel-Sim/wiki/User-Stories-(US))
+### [Historias de usuario (HU)](https://github.com/EGS3D-Eafit/Kernel-Sim/wiki/User-Stories-(US))
 ### [Componentes del software](https://github.com/EGS3D-Eafit/Kernel-Sim/wiki/Componentes-del-software)
 ### [Diagrama de arquitectura inicial](https://github.com/EGS3D-Eafit/Kernel-Sim/wiki/Diagrama-de-arquitectura-inicial)
