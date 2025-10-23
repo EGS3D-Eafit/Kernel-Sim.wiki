@@ -12,7 +12,7 @@ El proyecto se divide en los siguientes componentes principales:
 
 | Componente | Descripción |
 |-------------|-------------|
-| **CLI (Command Line Interface)** | Recibe los comandos del usuario (`run`, `status`, etc.) y los envía al núcleo simulado. |
+| **CLI (Command Line Interface)** | Recibe los comandos del usuario y los envía al núcleo simulado. |
 | **Núcleo Simulado (Kernel-Sim)** | Coordina los módulos internos del sistema operativo. |
 | **CPU** | Simula la ejecución y planificación de procesos. |
 | **Memoria** | Administra la asignación y liberación de espacios en memoria. |
