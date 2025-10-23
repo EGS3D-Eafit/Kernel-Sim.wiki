@@ -11,9 +11,9 @@
 ---
 
 ### **Integrantes**
+- Alejandro Jaramillo Rodriguez
 - Athina Cappelletti  
 - David Alejandro Ballesteros Jaimes
--
 
 ---
 
