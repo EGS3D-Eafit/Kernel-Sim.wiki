@@ -1,12 +1,12 @@
-# 🧩 Arquitectura del Núcleo Simulado – *Kernel-Sim*
+# Arquitectura del Núcleo Simulado – *Kernel-Sim*
 
-## 🎯 Propósito
+## Propósito
 Esta página describe la **arquitectura interna de Kernel-Sim**, explicando los módulos principales del núcleo, sus relaciones y los contratos entre ellos.  
 Sirve como guía para entender cómo el simulador representa el comportamiento de un sistema operativo real.
 
 ---
 
-## 🧱 Estructura General
+## Estructura General
 
 El proyecto se divide en los siguientes componentes principales:
 
@@ -21,7 +21,7 @@ El proyecto se divide en los siguientes componentes principales:
 
 ---
 
-## 🧩 Módulos y Contratos
+## Módulos y Contratos
 
 
 <img width="1052" height="662" alt="Captura de pantalla 2025-10-23 015325" src="https://github.com/user-attachments/assets/883248ff-7bd4-46c1-b267-27061801232f" />
@@ -29,7 +29,7 @@ El proyecto se divide en los siguientes componentes principales:
 
 ---
 
-### 🔗 Relaciones entre módulos
+### Relaciones entre módulos
 
 | Relación | Descripción |
 |-----------|-------------|
@@ -41,7 +41,7 @@ El proyecto se divide en los siguientes componentes principales:
 
 ---
 
-## ⚙️ Coordinador del Núcleo
+## Coordinador del Núcleo
 
 El **Coordinador del Núcleo** es el componente encargado de:
 - Crear, destruir y sincronizar procesos simulados.  
@@ -50,7 +50,7 @@ El **Coordinador del Núcleo** es el componente encargado de:
 
 ---
 
-## 🧠 Flujo de ejecución
+## Flujo de ejecución
 
 1. El **usuario** ejecuta un comando desde la **CLI**.  
 2. La **CLI** traduce el comando a una acción dentro del **Núcleo Simulado**.  
